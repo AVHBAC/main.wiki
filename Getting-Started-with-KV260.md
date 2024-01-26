@@ -1,0 +1,3 @@
+Welcome to the main wiki!
+
+Document the getting started process here...

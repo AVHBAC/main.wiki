@@ -1,0 +1,1 @@
+https://docs.amd.com/r/en-US/ds987-k26-som/SOM-Connector-Overview
